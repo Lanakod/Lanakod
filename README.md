@@ -2,90 +2,54 @@
   <img src="assets/profile-header.svg" alt="Lanakod — Build. Ship. Operate." width="100%" />
 </p>
 
-<h1 align="center">Hi, I'm Maxim Malakhov 👋</h1>
+# Maxim Malakhov
 
-<p align="center">
-  <strong>Full-stack Developer · DevOps Engineer</strong><br />
-  From TypeScript applications to the infrastructure that runs them.
-</p>
+**DevOps & Infrastructure Engineer · Software Developer**
 
-<p align="center">
-  <a href="https://t.me/lanakod">Telegram</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:malakhovma@lanakod.com">malakhovma@lanakod.com</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Lanakod?tab=repositories">All repositories</a>
-</p>
+I build software for the systems I operate: infrastructure monitoring, administration tools and desktop applications. I work across application development, Linux servers, networking and containerised deployments.
 
-## What I build
-
-I build web applications, tools for managing servers, and automation for everyday infrastructure tasks. My work spans backend APIs with **NestJS and Express**, interfaces with **React and Next.js**, and deployments with **Docker and Docker Compose**.
-
-I care about clear types, maintainable code, and systems that are straightforward to deploy and operate.
+[Portfolio](https://lanakod.com/en) · [Telegram](https://t.me/lanakod) · [Email](mailto:malakhovma@lanakod.com)
 
 ## Selected projects
 
 ### [Samba Panel](https://github.com/Lanakod/samba-panel)
 
-A web interface for managing Samba users and file shares. Edit configuration, inspect container status, and view logs from one place.
+A Docker-hosted web interface for managing Samba users and file shares, editing configuration and inspecting service status.
 
-`TypeScript` `Next.js` `Docker` `amd64 / arm64`
+`TypeScript` · `Next.js` · `Docker`
 
-### [Xray Subscription Updater](https://github.com/Lanakod/xray-subscription-updater)
+### [RemnaDog](https://github.com/Lanakod/remnadog)
 
-Automates subscription downloads, Xray configuration generation, validation, and restarts. Keeps the existing configuration if an update fails.
+A read-only Linux monitoring agent that checks containers, DNS and TLS, and reports incidents and recovery to Telegram.
 
-`Python` `Docker` `Xray` `Automation`
+`Go` · `Linux` · `Docker`
 
-### [Russian Android Apps](https://github.com/Lanakod/russian-android-apps)
+### [Slop Mail](https://github.com/Lanakod/slop-mail)
 
-A categorized collection of Android package names for per-app routing in compatible clients.
+A local-first email client for macOS and Windows with conversation-based threads, offline search and local drafts.
 
-`Android` `Networking` `Routing lists`
+`Rust` · `Tauri` · `SQLite`
 
-## Core stack
+### [DriverScout](https://github.com/Lanakod/DriverScout)
 
-<p>
-  <img src="assets/typescript.svg" alt="TypeScript" height="28" />
-  <img src="assets/react.svg" alt="React" height="28" />
-  <img src="assets/nextjs.svg" alt="Next.js" height="28" />
-  <img src="assets/nestjs.svg" alt="NestJS" height="28" />
-</p>
-<p>
-  <img src="assets/docker.svg" alt="Docker" height="28" />
-  <img src="assets/github-actions.svg" alt="GitHub Actions" height="28" />
-  <img src="assets/postgresql.svg" alt="PostgreSQL" height="28" />
-  <img src="assets/redis.svg" alt="Redis" height="28" />
-</p>
+A portable Windows support utility that identifies devices with missing drivers and prepares search links and offline reports from hardware IDs.
 
-<details>
-<summary><strong>More technologies I work with</strong></summary>
+`C#` · `.NET` · `WinForms`
 
-| Area                   | Technologies                                           |
-|:-----------------------|:-------------------------------------------------------|
-| Languages              | TypeScript, JavaScript, Go, C#, Kotlin                 |
-| Backend                | NestJS, Express, .NET, Socket.IO, Sequelize            |
-| Frontend               | React, Next.js, Redux, Tailwind CSS                    |
-| Infrastructure & tools | Docker, Docker Compose, Nginx, GitHub Actions, Swagger |
-| Databases              | PostgreSQL, MongoDB, MySQL, Redis                      |
+## Infrastructure tools and resources
 
-</details>
+- [Gitea Act Runner](https://github.com/Lanakod/gitea_act_runner): Docker packaging and automated releases for self-hosted CI runners.
+- [Xray Subscription Updater](https://github.com/Lanakod/xray-subscription-updater): generates and validates configuration updates from subscriptions.
+- [Russian Android Apps](https://github.com/Lanakod/russian-android-apps): a maintained collection of Android package identifiers for per-app routing.
 
-## A little more about me
+[Browse all public repositories →](https://github.com/Lanakod?tab=repositories)
 
-```typescript
-const lanakod = {
-  name: "Maxim Malakhov",
-  languages: ["ru_RU", "en_US"],
-  focus: ["Full-stack development", "DevOps"],
-  interests: ["Distributed systems", "Microservices"],
-  motto: "Build it. Understand it. Keep it running.",
-} as const;
-```
+## Engineering focus
+
+- **Infrastructure:** Linux, Docker Compose, networking, DNS, reverse proxies.
+- **Development:** TypeScript, React, Next.js, Go, Rust and C#.
+- **Delivery:** GitHub Actions, container builds, deployment automation and operational monitoring.
 
 ---
 
-<p align="center">
-  Have a question about a project or an idea to discuss? <a href="https://t.me/lanakod">Let's talk.</a><br />
-  <sub>DDD — Davai Davai Deploy.</sub>
-</p>
+<sub>DDD · Davai Davai Deploy.</sub>
