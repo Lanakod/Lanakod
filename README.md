@@ -12,12 +12,6 @@ I build software for the systems I operate: infrastructure monitoring, administr
 
 ## Selected projects
 
-### [Samba Panel](https://github.com/Lanakod/samba-panel)
-
-A Docker-hosted web interface for managing Samba users and file shares, editing configuration and inspecting service status.
-
-`TypeScript` · `Next.js` · `Docker`
-
 ### [RemnaDog](https://github.com/Lanakod/remnadog)
 
 A read-only Linux monitoring agent that checks containers, DNS and TLS, and reports incidents and recovery to Telegram.
